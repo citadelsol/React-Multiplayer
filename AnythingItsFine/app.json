@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "AnythingItsFine",
+    "slug": "AnythingItsFine",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "anythingitsfine",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.citadelsol.AnythingItsFine",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#208AEF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      [
+        "@isvend/expo-udp",
+        {
+          "localNetworkUsageDescription": "This app uses the local network to discover and communicate with devices.",
+          "multicast": true
+        }
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": ["@assets/fonts/hexgon.ttf", "@assets/fonts/bodytext.ttf"]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "1b13bfad-3d4c-42b8-91e3-e5c674a991a4"
+      }
+    }
+  }
+}
